@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "name": "مدونة علوم الحاسوب - الصف الثالث الثانوي",
+  "short_name": "علوم الحاسوب",
+  "description": "مدونة علوم الحاسوب للصف الثالث الثانوي - إعداد الأستاذ معاوية عكوف",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8f6ee",
+  "theme_color": "#40552e",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
